@@ -26,3 +26,9 @@ For rust memory profiling, this is a place to look at
 
 Usage of flamegraphs
 - https://www.brendangregg.com/Slides/LISA13_Flame_Graphs.pdf (touches CPU, memory, IO, off cpu etc)
+
+
+My kitchen sink of ideas
+- terminal (curses/tui) based flamegraphs
+- interactive [call graph](https://user-images.githubusercontent.com/5244316/68571082-1f50ff80-049d-11ea-8437-211ab0d80480.png)
+- streaming flamegraph / timeline flamegraph
