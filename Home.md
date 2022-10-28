@@ -23,3 +23,5 @@ Some blog posts
 For rust memory profiling, this is a place to look at
 - https://github.com/nnethercote/dhat-rs/blob/master/src/lib.rs (I wonder if it'd be possible to do the same using bpf probes)
 
+Usage of flamegraphs
+- https://www.brendangregg.com/Slides/LISA13_Flame_Graphs.pdf (touches CPU, memory, IO, off cpu etc)
