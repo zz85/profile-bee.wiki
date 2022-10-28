@@ -1,0 +1,25 @@
+Welcome to the profile-bee wiki!
+
+Here's some interesting links I've found on the web that may be useful for this project
+
+
+For interactive flamegraph interaction
+- http://martinspier.io/d3-flame-graph/
+
+Useful example of inspecting remote processes (used in py-spy iirc)
+- https://github.com/benfred/remoteprocess
+
+Other open source continuous profilers (seems to be mostly Go based)
+- https://github.com/pyroscope-io/pyroscope
+- https://github.com/Granulate/gprofiler (perf based)
+
+Rust profiling
+- https://github.com/tikv/pprof-rs
+
+Some blog posts
+- https://inspektor.cloud/blog/how-profiler-works/
+- https://pyroscope.io/blog/ebpf-profiling-pros-cons/
+
+For rust memory profiling, this is a place to look at
+- https://github.com/nnethercote/dhat-rs/blob/master/src/lib.rs (I wonder if it'd be possible to do the same using bpf probes)
+
