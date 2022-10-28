@@ -19,6 +19,7 @@ Rust profiling
 Some blog posts
 - https://inspektor.cloud/blog/how-profiler-works/
 - https://pyroscope.io/blog/ebpf-profiling-pros-cons/
+- https://www.markhansen.co.nz/profiler-uis/ (a collection of different flamegraph UIs, nothing too groundbreaking here - was hoping to find some ascii flamegraphs intead)
 
 For rust memory profiling, this is a place to look at
 - https://github.com/nnethercote/dhat-rs/blob/master/src/lib.rs (I wonder if it'd be possible to do the same using bpf probes)
