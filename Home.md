@@ -28,6 +28,9 @@ Usage of flamegraphs
 - https://www.brendangregg.com/Slides/LISA13_Flame_Graphs.pdf (touches CPU, memory, IO, off cpu etc)
 
 
+Fp (elf, dwarf) vs Orc
+https://blogs.oracle.com/linux/post/unwinding-stack-frame-pointers-and-orc
+
 My kitchen sink of ideas
 - terminal (curses/tui) based flamegraphs
 - interactive [call graph](https://user-images.githubusercontent.com/5244316/68571082-1f50ff80-049d-11ea-8437-211ab0d80480.png)
