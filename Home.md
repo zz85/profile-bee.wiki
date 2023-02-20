@@ -35,3 +35,9 @@ My kitchen sink of ideas
 - terminal (curses/tui) based flamegraphs
 - interactive [call graph](https://user-images.githubusercontent.com/5244316/68571082-1f50ff80-049d-11ea-8437-211ab0d80480.png)
 - streaming flamegraph / timeline flamegraph
+
+
+Other approaches to profiling
+- https://developer.mantidproject.org/ProfilingWithValgrind.html
+- https://gernotklingler.com/blog/gprof-valgrind-gperftools-evaluation-tools-application-level-cpu-profiling-linux/
+- https://www.gabriel.urdhr.fr/2014/05/23/flamegraph/#using-flamegraph-with-the-poor-mans-profiler-based-on-gdb
