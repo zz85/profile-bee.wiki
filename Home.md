@@ -41,3 +41,5 @@ Other approaches to profiling
 - https://developer.mantidproject.org/ProfilingWithValgrind.html
 - https://gernotklingler.com/blog/gprof-valgrind-gperftools-evaluation-tools-application-level-cpu-profiling-linux/
 - https://www.gabriel.urdhr.fr/2014/05/23/flamegraph/#using-flamegraph-with-the-poor-mans-profiler-based-on-gdb
+- https://github.com/markhpc/uwpmp https://github.com/libunwind/libunwind/blob/master/src/elfxx.c#L271-L274
+- https://nnethercote.github.io/perf-book/profiling.html
