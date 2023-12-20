@@ -46,3 +46,4 @@ Other approaches to profiling
 - https://www.polarsignals.com/blog/posts/2022/11/29/profiling-without-frame-pointers
 - https://psy-lob-saw.blogspot.com/2016/02/why-most-sampling-java-profilers-are.html
 - https://github.com/async-profiler/async-profiler
+- https://github.com/grafana/agent/
