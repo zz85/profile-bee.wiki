@@ -35,7 +35,7 @@ My kitchen sink of ideas
 - terminal (curses/tui) based flamegraphs
 - interactive [call graph](https://user-images.githubusercontent.com/5244316/68571082-1f50ff80-049d-11ea-8437-211ab0d80480.png)
 - streaming flamegraph / timeline flamegraph
-
+- integration with aws codeguru profiler https://github.com/awslabs/aws-sdk-rust/blob/0e6f17c335debcf8908b615399678479e9ff62e8/sdk/codeguruprofiler/README.md?plain=1 https://crates.io/crates/aws-sdk-codeguruprofiler/0.30.0
 
 Other approaches to profiling
 - https://developer.mantidproject.org/ProfilingWithValgrind.html
@@ -43,3 +43,6 @@ Other approaches to profiling
 - https://www.gabriel.urdhr.fr/2014/05/23/flamegraph/#using-flamegraph-with-the-poor-mans-profiler-based-on-gdb
 - https://github.com/markhpc/uwpmp https://github.com/libunwind/libunwind/blob/master/src/elfxx.c#L271-L274
 - https://nnethercote.github.io/perf-book/profiling.html
+- https://www.polarsignals.com/blog/posts/2022/11/29/profiling-without-frame-pointers
+- https://psy-lob-saw.blogspot.com/2016/02/why-most-sampling-java-profilers-are.html
+- https://github.com/async-profiler/async-profiler
