@@ -23,6 +23,8 @@ Some blog posts
 
 For rust memory profiling, this is a place to look at
 - https://github.com/nnethercote/dhat-rs/blob/master/src/lib.rs (I wonder if it'd be possible to do the same using bpf probes)
+- https://eunomia.dev/en/tutorials/16-memleak/#memleak-kernel-space-ebpf-program-implementation
+- https://github.com/iovisor/bcc/blob/master/tools/memleak.py
 
 Usage of flamegraphs
 - https://www.brendangregg.com/Slides/LISA13_Flame_Graphs.pdf (touches CPU, memory, IO, off cpu etc)
@@ -30,6 +32,7 @@ Usage of flamegraphs
 
 Fp (elf, dwarf) vs Orc
 https://blogs.oracle.com/linux/post/unwinding-stack-frame-pointers-and-orc
+https://github.com/bpftrace/bpftrace/issues/1006
 
 My kitchen sink of ideas
 - terminal (curses/tui) based flamegraphs
