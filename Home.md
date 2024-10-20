@@ -25,7 +25,8 @@ For rust memory profiling, this is a place to look at
 - https://github.com/nnethercote/dhat-rs/blob/master/src/lib.rs (I wonder if it'd be possible to do the same using bpf probes)
 - https://eunomia.dev/en/tutorials/16-memleak/#memleak-kernel-space-ebpf-program-implementation
 - https://github.com/iovisor/bcc/blob/master/tools/memleak.py
-- https://medium.com/tezedge/halving-the-tezedge-nodes-memory-usage-with-an-ebpf-based-memory-profiler-2bfd32f94f69
+- https://www.reddit.com/r/rust/comments/ojzc3z/implementation_of_an_ebpf_memory_profiler_has/ | https://medium.com/tezedge/halving-the-tezedge-nodes-memory-usage-with-an-ebpf-based-memory-profiler-2bfd32f94f69
+- https://www.brendangregg.com/FlameGraphs/memoryflamegraphs.html
 
 
 Usage of flamegraphs
