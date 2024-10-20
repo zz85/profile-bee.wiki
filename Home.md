@@ -56,9 +56,12 @@ Other approaches to profiling
 - https://github.com/grafana/agent/
 - https://www.brendangregg.com/blog/2024-03-17/the-return-of-the-frame-pointers.html
 - https://github.com/Granulate/gprofiler?tab=readme-ov-file
+- https://github.com/open-telemetry/opentelemetry-ebpf-profiler
 
 Continuous profiling services
 - [pyroscope](https://pyroscope.io/)
 - https://grafana.com/oss/pyroscope/
+- https://opentelemetry.io/blog/2024/profiling/
 - https://www.elastic.co/observability/universal-profiling
 - https://docs.datadoghq.com/getting_started/profiler/ | https://docs.datadoghq.com/profiler/
+
