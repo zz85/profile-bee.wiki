@@ -49,6 +49,9 @@ Other approaches to profiling
 - https://github.com/markhpc/uwpmp https://github.com/libunwind/libunwind/blob/master/src/elfxx.c#L271-L274
 - https://nnethercote.github.io/perf-book/profiling.html
 - https://www.polarsignals.com/blog/posts/2022/11/29/profiling-without-frame-pointers
+- https://www.polarsignals.com/blog/posts/2022/11/29/dwarf-based-stack-walking-using-ebpf
 - https://psy-lob-saw.blogspot.com/2016/02/why-most-sampling-java-profilers-are.html
 - https://github.com/async-profiler/async-profiler
 - https://github.com/grafana/agent/
+- https://www.brendangregg.com/blog/2024-03-17/the-return-of-the-frame-pointers.html
+- https://github.com/Granulate/gprofiler?tab=readme-ov-file
