@@ -50,8 +50,15 @@ Other approaches to profiling
 - https://nnethercote.github.io/perf-book/profiling.html
 - https://www.polarsignals.com/blog/posts/2022/11/29/profiling-without-frame-pointers
 - https://www.polarsignals.com/blog/posts/2022/11/29/dwarf-based-stack-walking-using-ebpf
+- https://github.com/parca-dev/parca-agent
 - https://psy-lob-saw.blogspot.com/2016/02/why-most-sampling-java-profilers-are.html
 - https://github.com/async-profiler/async-profiler
 - https://github.com/grafana/agent/
 - https://www.brendangregg.com/blog/2024-03-17/the-return-of-the-frame-pointers.html
 - https://github.com/Granulate/gprofiler?tab=readme-ov-file
+
+Continuous profiling services
+- [pyroscope](https://pyroscope.io/)
+- https://grafana.com/oss/pyroscope/
+- https://www.elastic.co/observability/universal-profiling
+- https://docs.datadoghq.com/getting_started/profiler/ | https://docs.datadoghq.com/profiler/
