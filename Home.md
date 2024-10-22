@@ -70,3 +70,9 @@ Continuous profiling services
 - https://www.elastic.co/observability/universal-profiling
 - https://docs.datadoghq.com/getting_started/profiler/ | https://docs.datadoghq.com/profiler/
 
+Profile viewers
+- https://www.speedscope.app/
+- https://flamegraph.com/
+- https://profiler.firefox.com/
+- https://ui.perfetto.dev/
+
