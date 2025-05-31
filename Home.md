@@ -64,6 +64,7 @@ unwinding / stack walking with no frame pointers
 - https://www.brendangregg.com/blog/2024-03-17/the-return-of-the-frame-pointers.html
 - https://github.com/bpftrace/bpftrace/issues/1744
 - https://github.com/bpftrace/bpftrace/issues/1006#issuecomment-770448497
+- https://www.brendangregg.com/blog/2016-01-18/ebpf-stack-trace-hack.html
 
 
 Continuous profiling services
