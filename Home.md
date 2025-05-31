@@ -65,6 +65,7 @@ unwinding / stack walking with no frame pointers
 - https://github.com/bpftrace/bpftrace/issues/1744
 - https://github.com/bpftrace/bpftrace/issues/1006#issuecomment-770448497
 - https://www.brendangregg.com/blog/2016-01-18/ebpf-stack-trace-hack.html
+- Instruction pointers: https://github.com/iovisor/bcc/blob/c31a1ca305f787ba53e001ead45ebf65233a32cf/tools/profile.py#L201C35-L201C39
 
 
 Continuous profiling services
