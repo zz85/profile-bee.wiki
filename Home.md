@@ -85,3 +85,8 @@ Terminal flamegraphs
 - https://github.com/YS-L/flamelens
 - https://github.com/laixintao/flameshow
 - https://github.com/4rtzel/tfg?tab=readme-ov-file
+
+Symbolization
+- https://github.com/libbpf/blazesym
+- https://github.com/open-telemetry/opentelemetry-ebpf-profiler/pull/267
+
