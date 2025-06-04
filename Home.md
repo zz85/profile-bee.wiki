@@ -70,7 +70,8 @@ unwinding / stack walking with no frame pointers
 - pprof-rs https://github.com/tikv/pprof-rs/
 - async-profiler agent https://crates.io/crates/async-profiler-agent
 - https://github.com/rust-lang/backtrace-rs
-
+- https://github.com/dvc94ch/cargo-trace
+- https://news.ycombinator.com/item?id=33788794
 
 Continuous profiling services
 - [pyroscope](https://pyroscope.io/)
