@@ -105,4 +105,8 @@ Recent readings
 - https://github.com/open-telemetry/opentelemetry-ebpf-profiler/blob/main/support/ebpf/off_cpu.ebpf.c
 - https://www.phind.com/search/cmbk4ez9o00003b6oup1tjzq4
 - https://github.com/iovisor/bcc/pull/4463/files
-- https://github.com/parca-dev/parca-agent/releases/tag/v0.10.0
+- https://github.com/parca-dev/parca-agent/releases/tag/v0.10.0 initial ebpf release
+  - docs https://github.com/parca-dev/parca-agent/pull/1054/files
+  - sharding https://github.com/parca-dev/parca-agent/pull/1042/files
+  - table https://github.com/parca-dev/parca-agent/pull/1127/files
+- https://lesenechal.fr/en/linux/unwinding-the-stack-the-hard-way
