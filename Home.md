@@ -95,3 +95,13 @@ Symbolization
 - https://github.com/libbpf/blazesym
 - https://github.com/open-telemetry/opentelemetry-ebpf-profiler/pull/267
 
+
+Recent readings
+- https://github.com/dvc94ch/cargo-trace/blob/master/cargo-trace/probe/src/main.rs
+- https://deepwiki.com/grafana/opentelemetry-ebpf-profiler/3.2-stack-unwinding
+- https://github.com/open-telemetry/opentelemetry-ebpf-profiler/blob/dd0c20701b191975d6c13408c92d7fed637119da/support/ebpf/native_stack_trace.ebpf.c#L860C6-L860C36
+- https://github.com/open-telemetry/opentelemetry-ebpf-profiler/blob/3d519eadb550ce96e2919d9b2254ab52663852b1/support/ebpf/tracemgmt.h#L553
+- https://github.com/open-telemetry/opentelemetry-ebpf-profiler/blob/main/design-docs/00001-off-cpu-profiling/README.md
+- https://github.com/open-telemetry/opentelemetry-ebpf-profiler/blob/main/support/ebpf/off_cpu.ebpf.c
+- https://www.phind.com/search/cmbk4ez9o00003b6oup1tjzq4
+- https://github.com/iovisor/bcc/pull/4463/files
