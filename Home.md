@@ -110,3 +110,9 @@ Recent readings
   - sharding https://github.com/parca-dev/parca-agent/pull/1042/files
   - table https://github.com/parca-dev/parca-agent/pull/1127/files
 - https://lesenechal.fr/en/linux/unwinding-the-stack-the-hard-way
+- https://github.com/grafana/opentelemetry-ebpf-profiler/blob/fe88872504be9b779be5e3efbdd4b7ce5d9957ee/nativeunwind/elfunwindinfo/README.md
+- https://deepwiki.com/kevin-lesenechal/elf-info/4.5-exception-handling-analysis
+- https://deepwiki.com/nbdd0121/unwinding/3.2-unwinding-process
+- https://deepwiki.com/grafana/opentelemetry-ebpf-profiler/3.2-stack-unwinding
+- https://deepwiki.com/dvc94ch/cargo-trace/3.3-stack-unwinding
+- https://deepwiki.com/kevin-lesenechal/elf-info/4.5-exception-handling-analysis
