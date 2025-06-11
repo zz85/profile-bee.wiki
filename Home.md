@@ -116,3 +116,4 @@ Recent readings
 - https://deepwiki.com/grafana/opentelemetry-ebpf-profiler/3.2-stack-unwinding
 - https://deepwiki.com/dvc94ch/cargo-trace/3.3-stack-unwinding
 - https://deepwiki.com/kevin-lesenechal/elf-info/4.5-exception-handling-analysis
+- https://news.ycombinator.com/item?id=33788794
