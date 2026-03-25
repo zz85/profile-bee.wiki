@@ -119,4 +119,5 @@ Recent readings
 - https://news.ycombinator.com/item?id=33788794
 
 - ebpf tui https://github.com/pythops/oryx
-- https://github.com/elastic/devfiler
+- otel collector https://github.com/elastic/devfiler
+- alternative ebpf rust https://github.com/javierhonduco/lightswitch
